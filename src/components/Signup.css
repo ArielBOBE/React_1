@@ -1,0 +1,10 @@
+.credential-container {
+    display: flex;
+    flex-direction: column;
+}
+
+.signup-header {
+    color: white;
+    font-size: 30px;
+}
+

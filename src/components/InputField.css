@@ -1,0 +1,28 @@
+.signup-input-symbol {
+    width: 20px;
+    position: absolute;
+    left: 10px;
+    top: 50%;
+    transform: translateY(-80%);
+}
+
+.signup-label {
+    color: #E2E8F0;
+    font-size: 13px;
+}
+
+.signup-input-field {
+    padding: 20px 20px;
+    border-radius: 10px;
+    margin-top: 10px;
+    margin-bottom: 20px;
+    width: 400px;
+}
+
+.input-wrapper {
+    position: relative;
+}
+
+.input-wrapper input {
+    padding-left: 40px;
+}
