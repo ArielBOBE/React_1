@@ -6,13 +6,11 @@ import InputField from './InputField';
 export default function Signup() {
 
     return (
-        <div classname='signup-container'> 
-            <div className='credential-container'> 
-                <p className='signup-header'><b>Create your account</b></p>
-                <InputField text='Username' />
-                <InputField text='Email'  />
-                <InputField text='Password'  />
-            </div>
+        <div className='credential-container'> 
+            <p className='signup-header'><b>Create your account</b></p>
+            <InputField text='Username' />
+            <InputField text='Email'  />
+            <InputField text='Password'  />
         </div>
     )
 }

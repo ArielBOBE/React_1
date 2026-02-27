@@ -3,7 +3,7 @@
     position: absolute;
     left: 10px;
     top: 50%;
-    transform: translateY(-80%);
+    transform: translateY(-70%);
 }
 
 .signup-label {
@@ -15,12 +15,24 @@
     padding: 20px 20px;
     border-radius: 10px;
     margin-top: 10px;
-    margin-bottom: 20px;
-    width: 400px;
+    margin-bottom: 10px;
+    width: 100%;
+    flex-grow: 1;
+}
+
+.signup-info-symbol {
+    width: 10px;
+    margin-right: 5px;
+}
+
+.input-container small {
+    color: #64748B;
 }
 
 .input-wrapper {
+    display: flex;
     position: relative;
+    width: 100%;
 }
 
 .input-wrapper input {
